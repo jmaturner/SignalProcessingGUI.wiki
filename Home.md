@@ -1,7 +1,17 @@
-Welcome to the ECG-GUI wiki!
+Welcome to the Signal Processing GUI wiki!
+
+The software requires MatplotLib, numpy and Tkinter and is using Python 3.5 (earlier versions likely won't work without some tweaking).  
 
 This is an collaboration effort to create a signal processing program to load and analyze signal data.  
 The program should contain functions to analyze a signal (such as an ECG) and provide spectrum and noise information. 
 It will also allow filtering and plotting of the data. 
 
-The software currently uses MatplotLib, numpy and Tkinter. 
+Some functions in progress are:
+1. Allow user to enter sampling rate
+2. Allow upload of single column, and two-column data files. Where the first column is time. In this case the program should automatically calculate the sampling rate (time between samples) for the user. If just one column is uploaded (data, no time) the program would require the user to enter the sampling rate. 
+3. Auto scaling and adjustment of data files for plotting and analysis. 
+4. Low-pass and/or bandpass filter for bioamplifier data (ecg/emg/eeg). 
+5. ECG heart rate algorithm
+6. Clinical abnormality detection for ECG; HRV, inverse t-waves, Bradycardia, p-wave analysis. 
+
+
