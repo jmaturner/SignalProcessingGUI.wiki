@@ -1,13 +1,14 @@
-Welcome to the Signal Processing GUI wiki!
+# Welcome to the Signal Processing GUI wiki!
 
 ***
-The software requires MatplotLib, numpy and Tkinter and is using Python 3.5 (earlier versions likely won't work without some tweaking).  
+This is a project to create a signal processing program to load and analyze data.  
+The program contains functions to analyze a signal (such as an ECG) and provide spectrum and noise information. 
+ 
 ***
-This is an collaboration effort to create a signal processing program to load and analyze signal data.  
-The program should contain functions to analyze a signal (such as an ECG) and provide spectrum and noise information. 
-It will also allow filtering and plotting of the data. 
+The software requires MatplotLib, numpy and Tkinter and is using Python 3.5 (earlier versions likely won't work without some tweaking). If you are on Windows look into pip to install those packages. 
 ***
-Some functions in progress are:
+
+#Some functions in progress are:
 
 
 1. Allow user to enter sampling rate
