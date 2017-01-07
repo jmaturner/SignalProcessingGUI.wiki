@@ -2,7 +2,7 @@
 
 ***
 This is a project to create a signal processing program to load and analyze data.  
-The program contains functions to analyze a signal (such as an ECG) and provide spectrum and noise information. 
+The program contains functions to analyze a signal (such as an ECG or even a sound file) and provide spectrum and noise information. 
  
 ***
 The software requires MatplotLib, numpy and Tkinter and is using Python 3.5 (earlier versions likely won't work without some tweaking). If you are on Windows look into pip to install those packages. 
